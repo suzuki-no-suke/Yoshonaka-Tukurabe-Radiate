@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "984c370e942e75ad",
+    "type": "split",
+    "children": [
+      {
+        "id": "cdcbdfcfcddc52a0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b3f39356d4746edb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vault/260311-Everything-Claude-Code読書会/260311-Everything-Claude-Code読書会.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "260311-Everything-Claude-Code読書会"
+            }
+          },
+          {
+            "id": "0d215ca10a802041",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Vault/260306-Everything-Claude-Code読書配信/260306-Everything-Claude-Code読書配信.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "260306-Everything-Claude-Code読書配信"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0260cb5d1b32a61f",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d5fbaf02d65e3de",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "355cca14a9234872",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "d5416cbf3df6e6e1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "d46363719aebd68f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "f849daff3bec2d5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa4973d2f2d8b1f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8718831b45849eab",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "バックリンク"
+            }
+          },
+          {
+            "id": "c093a0178868c2f2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "アウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "1389ef16f6d322c6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "fa6881d7045774e8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "31e907ed83e2e8e3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "アウトライン"
+            }
+          },
+          {
+            "id": "a09ab1da075f8531",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {},
+              "icon": "lucide-info",
+              "title": "ファイルプロパティ"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新規ベースを作成": false,
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "b3f39356d4746edb",
+  "lastOpenFiles": [
+    "Vault/260306-Everything-Claude-Code読書配信/260306-Everything-Claude-Code読書配信.md",
+    "Vault/260311-Everything-Claude-Code読書会/260311-Everything-Claude-Code読書会.md",
+    "Vault/260306-Everything-Claude-Code読書配信/読書メモ.md",
+    "Vault/260311-Everything-Claude-Code読書会/読書地図.canvas",
+    "無題のファイル.base",
+    "Vault/260306-Everything-Claude-Code読書配信/覚書.md",
+    "Vault/260306-Everything-Claude-Code読書配信/読書地図.canvas",
+    "Vault/260311-Everything-Claude-Code読書会",
+    "Vault/260306-Everything-Claude-Code読書配信",
+    "Vault/260306-所信表明配信(限定公開)/質疑応答ではなく、タレコミ・雑談・たんつぼ.md",
+    "Vault/260306-所信表明配信(限定公開)/いくつかそういえばの決め事.md",
+    "Vault/260306-所信表明配信(限定公開)",
+    "Vault/260219-所信表明配信/lu107769c8ip0.tmp",
+    "つくらべ：挨拶.md",
+    "260219_所信表明配信.md",
+    "260219_改善点・反省点メモ.md",
+    "Vault/260219-所信表明配信/lu388769a0dye.tmp",
+    "Vault/260219-所信表明配信/lu388769a0dy8.tmp",
+    "Vault/260219-所信表明配信/lu388769a0dy2.tmp",
+    "Vault/260219-所信表明配信/lu388769a0dxx.tmp",
+    "Vault/260219-所信表明配信/260219-所信表明-資料.odp",
+    "Vault/(Templates)/common_meta.md",
+    "Images/image-1771451369520-260219_所信表明配信-image.png",
+    "Images/image-1771450767928-260219_所信表明配信-image.png",
+    "Excalidraw/Drawing 2026-02-19 06.48.08.excalidraw.md",
+    "260219_所信表明配信-1771450650611.png"
+  ]
+}

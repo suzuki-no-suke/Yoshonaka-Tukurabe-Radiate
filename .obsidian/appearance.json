@@ -1,0 +1,8 @@
+{
+  "enabledCssSnippets": [
+    "h1_background",
+    "h2_marking",
+    "h3_leftpin"
+  ],
+  "baseFontSize": 17
+}

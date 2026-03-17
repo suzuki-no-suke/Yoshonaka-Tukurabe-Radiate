@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"ab2ace597223f356","x":0,"y":-360,"width":160,"height":50,"type":"text","text":"ClaudeCode"},
+		{"id":"53c20e3b13cca9d9","x":160,"y":-241,"width":250,"height":60,"type":"text","text":"素で使うと、何が不便か。\n-> その解決"},
+		{"id":"dc6eb421d191fd9f","x":-90,"y":-42,"width":250,"height":60,"type":"text","text":"Skills"},
+		{"id":"bc92a34a85541179","x":135,"y":18,"width":210,"height":50,"type":"text","text":"SubAgents"},
+		{"id":"18d4e657391ccb17","x":285,"y":100,"width":250,"height":60,"type":"text","text":"Slash Commands"},
+		{"id":"c63b4d8166a9bb31","x":345,"y":-72,"width":250,"height":60,"type":"text","text":"CLAUDE.md"},
+		{"id":"88cc4b90a7237cb3","x":595,"y":18,"width":250,"height":60,"type":"text","text":"Hooks"},
+		{"id":"9c501688aabb1e0e","type":"file","file":"Vault/260306-Everything-Claude-Code読書配信/読書メモ.md","x":-520,"y":-534,"width":400,"height":398}
+	],
+	"edges":[
+		{"id":"f8d942e25a449e12","fromNode":"9c501688aabb1e0e","fromSide":"right","toNode":"ab2ace597223f356","toSide":"left"},
+		{"id":"d4e40f3328fa9df8","fromNode":"ab2ace597223f356","fromSide":"bottom","toNode":"53c20e3b13cca9d9","toSide":"top"},
+		{"id":"b1ee7eb7612f978b","fromNode":"53c20e3b13cca9d9","fromSide":"bottom","toNode":"dc6eb421d191fd9f","toSide":"top"},
+		{"id":"c769224df7673335","fromNode":"53c20e3b13cca9d9","fromSide":"bottom","toNode":"bc92a34a85541179","toSide":"top"},
+		{"id":"f693295ccab42529","fromNode":"53c20e3b13cca9d9","fromSide":"bottom","toNode":"18d4e657391ccb17","toSide":"top"},
+		{"id":"c6ec2d3f8b71ebea","fromNode":"53c20e3b13cca9d9","fromSide":"bottom","toNode":"c63b4d8166a9bb31","toSide":"top"},
+		{"id":"de0e45aa0ac55371","fromNode":"53c20e3b13cca9d9","fromSide":"bottom","toNode":"88cc4b90a7237cb3","toSide":"top"}
+	]
+}
